@@ -1,1 +1,15 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://jatinkumar33.github.io/jatin-kumar-portfolio/</loc></url></urlset>
+<?xml version='1.0' encoding='UTF-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://jatinkumar33.github.io/jatin-kumar-portfolio/</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://jatinkumar33.github.io/jatin-kumar-portfolio/blog/</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://jatinkumar33.github.io/jatin-kumar-portfolio/blog/ai-search-optimisation-chatgpt-google-2027/</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+</urlset>

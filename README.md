@@ -12,3 +12,7 @@ The standee PDF is a web-size raster copy of the supplied print file. The origin
 To update a project dialog, edit the `cases` object in `script.js`. To replace the resume, retain the path `assets/Jatin_Kumar_Resume.pdf`. Keep evidence captions and alt text accurate when replacing images.
 
 QA: local asset and anchor checks, JS syntax validation, desktop and mobile browser inspection, project filters, dialogs and mobile navigation.
+
+The blog index is in `blog/index.html`. Each article has its own directory under `blog/` with an `index.html`. For a new post, link it from the blog index and add its canonical URL to `sitemap.xml`. Shared portfolio and article styles are in `portfolio.css` and `blog.css`.
+
+The ChatGPT screenshots are dated examples cropped to the relevant questions and results. The article’s editorial photographs are illustrations.
